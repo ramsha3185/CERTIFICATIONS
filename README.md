@@ -35,3 +35,19 @@ A certification from HubSpot Academy, valid from April 2026 to May 2027.
 **Why I took it.** My agency work involved client communication and sales, and I wanted to understand how sales, marketing and customer teams work together using data and processes.
 
 **What I learned.** I studied the fundamental principles and best practices of revenue operations.
+
+### Project Management: Creating the WBS
+
+A guided project offered through Coursera, completed in January 2027.
+
+**Why I took it.** I wanted to learn how to break a project into small, clear tasks.
+
+**What I learned.** I learned how to create a Work Breakdown Structure (WBS), which makes a project easier to plan and track.
+
+### Exploring the Basics of Project Management
+
+A course offered through IBM SkillsBuild, completed in November 2026 (2 hrs 15 mins).
+
+**Why I took it.** I wanted to understand the basics of project management, since I am working towards project coordination.
+
+**What I learned.** It introduced me to the fundamental concepts of project management and how projects are planned and managed.
